@@ -45,6 +45,9 @@ const controlSearchResults=async function(){
     recipeView.randerError(`${err}💥💥💥`);
   }
 }
+const newFeatures=function(){
+  console.log('hellow from new branch');
+}
 const controlPagination = function(goToPage){
     resultView.render(model.getSearchResult(Number(goToPage)));
     paginationView.render(model.state.search);

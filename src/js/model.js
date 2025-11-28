@@ -1,6 +1,6 @@
     import {async} from 'regenerator-runtime/runtime';
     import { API_URL, resultPerPage,KEY } from './config';
-    import { AJAX} from './helper';    
+    import {AJAX} from './helper';   
     export const state={
         recipe:{},
         search:{
